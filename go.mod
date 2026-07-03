@@ -9,7 +9,6 @@ require (
 	github.com/fbaube/stringutils v0.0.0-20260511123541-ab996b555f8d
 	github.com/fbaube/xmlutils v0.0.0-20251106122139-7e9277a71ff9
 	github.com/gabriel-vasile/mimetype v1.4.13
-	golang.org/x/tools v0.45.0
 	golang.org/x/tools/godoc v0.1.0-deprecated
 )
 
@@ -26,7 +25,6 @@ require (
 	github.com/mgutz/str v1.2.0 // indirect
 	github.com/nbio/xml v0.0.0-20260302224236-9f64bb3b5a9e // indirect
 	golang.org/x/exp v0.0.0-20260508232706-74f9aab9d74a // indirect
-	golang.org/x/net v0.54.0 // indirect
 	golang.org/x/sys v0.45.0 // indirect
 	gopkg.in/yaml.v2 v2.4.0 // indirect
 )
