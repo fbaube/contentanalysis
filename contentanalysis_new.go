@@ -168,8 +168,10 @@ func NewContentAnalysis(pFSO *FU.FSObject) (*ContentAnalysis, error) {
 	}
 	// Warn if they disagree
 	if stdlib_isBinary != isBinary {
-		L.L.Warning("NPA<%s>: MIME type: stdlib err, " +
+		L.L.Warning("Filext<%s>: MIME type: stdlib err, " +
 			"says is-binary: <%t>", filext, stdlib_isBinary)
+		L.L.Warning("Setting to non-binary.")
+		stdlib_isBinary = false 
 	}
 	if isBinary {
 		if cheatYaml || cheatXml || cheatHtml {
