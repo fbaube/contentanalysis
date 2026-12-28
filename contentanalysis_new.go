@@ -51,19 +51,19 @@ func NewContentAnalysis(pFSO *FU.FSObject) (*ContentAnalysis, error) {
 	   return nil, nil
 	}
 	var sCont string
-	if pFSO.TypedRaw != nil {
+	if pFSO.TypedRaw() != "" {
 	   // println("NewContentAnalysis: dupe pFSO.LoadContents?")
 	   }
 	sCont, elc := pFSO.Contents()
 	if elc != nil {
 	   pFSO.SetError(fmt.Errorf("LoadContents: %w", elc))
 	   return nil, &fs.PathError{ Op:"LoadContents",
-	   	  Path:pFSO.FPs.CreatPath(), Err:elc }
+	   	  Path:pFSO.CreFP(), Err:elc }
 	   }
 	if sCont == "" {
 	   // println("NewContentAnalysis: failed pFSO.Contents")
 	   }
-	filext := FP.Ext(pFSO.FPs.AbsFP)
+	filext := FP.Ext(pFSO.AbsFP())
 
 	// A trailing dot in the filename provides no filetype info
 	filext = FP.Ext(filext)
