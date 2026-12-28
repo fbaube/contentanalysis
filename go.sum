@@ -2,6 +2,8 @@ github.com/fatih/color v1.19.0 h1:Zp3PiM21/9Ld6FzSKyL5c/BULoe/ONr9KlbYVOfG8+w=
 github.com/fatih/color v1.19.0/go.mod h1:zNk67I0ZUT1bEGsSGyCZYZNrHuTkJJB+r6Q9VuMi0LE=
 github.com/fbaube/ctoken v0.0.0-20251106121702-333021124221 h1:7c4QGJmjCuUSaLUjlLPq15TRxz16832sH9+Mjxcs9lE=
 github.com/fbaube/ctoken v0.0.0-20251106121702-333021124221/go.mod h1:xoci0RjipFQZ+DSVQwyaDlXDNmzrbCPJaePltp2JP7g=
+github.com/fbaube/ctoken v0.0.0-20261228154147-9153ef8e4a11 h1:KEIjOC2punmRMVIS0+1N40pDnW7Zane4i+NOjkBdNDQ=
+github.com/fbaube/ctoken v0.0.0-20261228154147-9153ef8e4a11/go.mod h1:NxcMprXpBR5zr4O6pDkGl86P4Z289lFkg23aZzv0sKI=
 github.com/fbaube/dsmnd v0.0.0-20260915164011-625e12f2575f h1:O81GeriqFBDkD9CVGUy7q1RnpZQz0XzykJ11Z4eIkY8=
 github.com/fbaube/dsmnd v0.0.0-20260915164011-625e12f2575f/go.mod h1:bumODHnZVXkAqv1jfnzYY84yDR5OAJmwtWNQKYZ6efI=
 github.com/fbaube/dsmnd v0.0.0-20261101054938-29c6ca544c49 h1:UBkGyuOSZHCC+iBigmyA8K9cWL5SQlm8cuNSxJJAgqI=
@@ -32,6 +34,8 @@ github.com/fbaube/fileutils v0.0.0-20261228135356-0ee7ae79b53f h1:2yzgKsq4H5kHjI
 github.com/fbaube/fileutils v0.0.0-20261228135356-0ee7ae79b53f/go.mod h1:ehAWgo1PlwEoGLZbflElwY4nnFa04bkcqg9pNUzIQuw=
 github.com/fbaube/fileutils v0.0.0-20261228151121-2b00169ff2b3 h1:/kVvHK8cCdzXfj77ZIhjfAa2/rNewHF9Y+OJJTp46YE=
 github.com/fbaube/fileutils v0.0.0-20261228151121-2b00169ff2b3/go.mod h1:ehAWgo1PlwEoGLZbflElwY4nnFa04bkcqg9pNUzIQuw=
+github.com/fbaube/fileutils v0.0.0-20261228154705-b9030ae99c88 h1:6kSCm7XbeRWTRKJlvQEntg8t5XeSEwgaNyrXQJfzJlc=
+github.com/fbaube/fileutils v0.0.0-20261228154705-b9030ae99c88/go.mod h1:ehAWgo1PlwEoGLZbflElwY4nnFa04bkcqg9pNUzIQuw=
 github.com/fbaube/humanbytes v0.0.0-20250119091546-d58fbfdd444c h1:k6VDhhlL+FI8nrBAwQDoXyPEKN+MuOtSMaDJfzwnA7E=
 github.com/fbaube/humanbytes v0.0.0-20250119091546-d58fbfdd444c/go.mod h1:WUS3tn4t+FViNsl4VOqYiV51cJNIIeMjLI9fOfm+Ug8=
 github.com/fbaube/logutils v0.0.0-20250316184850-0569e5bc6b6d h1:hH8uBNU6Vasxh9Pf3bzNdA+JFAtckHavpQf+kpmvHC8=

@@ -51,9 +51,12 @@ func NewContentAnalysis(pFSO *FU.FSObject) (*ContentAnalysis, error) {
 	   return nil, nil
 	}
 	var sCont string
+    /*
+    2026.12 WTH was this ?!
 	if pFSO.TypedRaw() != "" {
 	   // println("NewContentAnalysis: dupe pFSO.LoadContents?")
 	   }
+    */
 	sCont, elc := pFSO.Contents()
 	if elc != nil {
 	   pFSO.SetError(fmt.Errorf("LoadContents: %w", elc))
