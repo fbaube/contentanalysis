@@ -42,7 +42,7 @@ import (
 func NewContentAnalysis(pFSO *FU.FSObject) (*ContentAnalysis, error) {
      	// println("NewContentAnalysis: Entering!")
      	// If it's not a file, GTFO
-	if pFSO.IsDirlike() {
+	if pFSO.Flags.IsDirlike() {
 	   // println("NewContentAnalysis: dirlike")
 	   return nil, nil
 	}

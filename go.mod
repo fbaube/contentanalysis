@@ -4,7 +4,7 @@ go 1.27.3
 
 require (
 	github.com/fbaube/ctoken v0.0.0-20261228154147-9153ef8e4a11
-	github.com/fbaube/fileutils v0.0.0-20261228154705-b9030ae99c88
+	github.com/fbaube/fileutils v0.0.0-20261228194058-cfaacddd9eaa
 	github.com/fbaube/mlog v0.0.0-20260906153105-a92fb895decf
 	github.com/fbaube/stringutils v0.0.0-20261122143006-48df54fb07e4
 	github.com/fbaube/xmlutils v0.0.0-20251106122139-7e9277a71ff9
